@@ -1,0 +1,42 @@
+ .panel { background:linear-gradient(145deg,rgba(16,27,45,.94),rgba(8,15,27,.94)); border:1px solid var(--line); border-radius:20px; box-shadow:0 18px 60px rgba(0,0,0,.22); }
+.panel-pad { padding:22px; }
+.btn { border:1px solid var(--line); border-radius:12px; padding:12px 18px; color:var(--text); background:rgba(255,255,255,.035); font-weight:700; font-size:12px; letter-spacing:.5px; transition:.2s ease; }
+.btn:hover { transform:translateY(-2px); border-color:rgba(0,229,255,.5); background:rgba(0,229,255,.08); }
+.btn-primary { color:#031009; border-color:var(--green); background:var(--green); box-shadow:0 0 24px rgba(57,255,120,.2); }
+.btn-primary:hover { background:#70ff9e; box-shadow:0 0 30px rgba(57,255,120,.35); }
+.btn-cyan { border-color:rgba(0,229,255,.5); color:var(--cyan); }
+.btn-small { padding:9px 12px; font-size:11px; }
+.stat-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+.stat { padding:14px; border-radius:13px; background:rgba(255,255,255,.035); border:1px solid rgba(255,255,255,.06); }
+.stat strong { display:block; color:var(--green); font:700 22px var(--heading); }
+.stat span { display:block; margin-top:6px; color:var(--muted); font-size:10px; text-transform:uppercase; letter-spacing:1px; }
+.skin-row { display:flex; gap:10px; flex-wrap:wrap; }
+.skin { display:flex; align-items:center; gap:8px; border:1px solid var(--line); background:rgba(255,255,255,.03); color:var(--text); border-radius:11px; padding:9px 12px; font-size:11px; }
+.skin.active { border-color:var(--green); background:rgba(57,255,120,.09); }
+.skin-dot { width:11px; height:11px; border-radius:50%; box-shadow:0 0 12px currentColor; }
+.leader-list { list-style:none; margin:0; padding:0; display:grid; gap:9px; }
+.leader-list li { display:flex; justify-content:space-between; gap:12px; padding:10px 12px; border-radius:10px; background:rgba(255,255,255,.035); color:var(--muted); font-size:12px; }
+.leader-list b { color:var(--text); }
+.game-layout { display:grid; grid-template-columns:minmax(0,1fr) 230px; gap:16px; align-items:start; }
+.game-panel { padding:14px; }
+.game-head { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:12px; }
+.game-head h2 { margin:0; font:700 12px var(--heading); letter-spacing:1.5px; }
+.canvas-wrap { width:100%; position:relative; overflow:hidden; border:1px solid rgba(57,255,120,.25); border-radius:13px; background:#050b12; box-shadow:inset 0 0 35px rgba(0,229,255,.04),0 0 26px rgba(57,255,120,.07); }
+#game-canvas { display:block; width:100%; height:auto; aspect-ratio:1/1; touch-action:none; }
+.game-side { display:grid; gap:12px; }
+.game-stat { display:flex; justify-content:space-between; align-items:center; padding:12px; border-radius:11px; background:rgba(255,255,255,.035); font-size:12px; color:var(--muted); }
+.game-stat b { color:var(--green); font:700 16px var(--heading); }
+.overlay { position:absolute; inset:0; display:grid; place-content:center; justify-items:center; gap:12px; padding:20px; text-align:center; background:rgba(3,8,15,.82); backdrop-filter:blur(7px); }
+.overlay h3 { margin:0; color:var(--green); font:800 clamp(20px,4vw,30px) var(--heading); }
+.overlay p { color:var(--muted); font-size:12px; line-height:1.6; }
+.hidden { display:none !important; }
+.dpad { display:grid; grid-template-columns:repeat(3,42px); grid-template-rows:repeat(2,40px); gap:5px; justify-content:center; margin:14px auto 0; }
+.dpad button { border:1px solid rgba(0,229,255,.35); border-radius:9px; background:rgba(0,229,255,.07); color:var(--cyan); font-size:17px; }
+.dpad button[data-dir="up"] { grid-column:2; }
+.dpad button[data-dir="left"] { grid-column:1; grid-row:2; }
+.dpad button[data-dir="down"] { grid-column:2; grid-row:2; }
+.dpad button[data-dir="right"] { grid-column:3; grid-row:2; }
+.setting-row { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:10px 0; color:var(--muted); font-size:12px; }
+.setting-row select,.setting-row input { accent-color:var(--green); }
+input[type="text"] { width:100%; padding:11px 12px; border:1px solid var(--line); border-radius:10px; color:var(--text); background:#08111f; outline:none; }
+.notice { color:var(--muted); font-size:11px; line-height:1.6; }

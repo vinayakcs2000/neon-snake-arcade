@@ -1,0 +1,22 @@
+ @media(max-width:800px) {
+  .dashboard { grid-template-columns:1fr; }
+  .game-layout { grid-template-columns:1fr; }
+  .game-side { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .game-side .panel:last-child { grid-column:1/-1; }
+}
+@media(max-width:520px) {
+  .wrap { padding:18px 14px 36px; }
+  .topbar { margin-bottom:24px; }
+  .brand { font-size:12px; }
+  .brand-mark { width:36px; height:36px; }
+  .hero { padding:22px 0; }
+  .hero h1 { letter-spacing:-1.5px; }
+  .hero p { font-size:12px; }
+  .hero-actions { display:grid; grid-template-columns:1fr 1fr; }
+  .hero-actions .btn { padding:13px 8px; }
+  .stat-grid { gap:7px; }
+  .stat { padding:10px; }
+  .stat strong { font-size:17px; }
+  .panel-pad { padding:16px; }
+  .game-side { grid-template-columns:1fr 1fr; }
+}
